@@ -1,0 +1,152 @@
+# Datenschutzrichtlinie
+
+**Stand:** 8. Februar 2026
+
+## 1. Einleitung
+
+Diese Datenschutzrichtlinie beschreibt, wie PTHub ("wir", "uns", "unsere App") personenbezogene Daten erhebt, verwendet, speichert und schützt, wenn Sie unsere mobile Anwendung nutzen.
+
+Wir nehmen den Schutz Ihrer personenbezogenen Daten sehr ernst und behandeln diese vertraulich sowie entsprechend den gesetzlichen Datenschutzvorschriften, insbesondere der EU-Datenschutz-Grundverordnung (DSGVO).
+
+## 2. Verantwortlicher
+
+Verantwortlich für die Datenverarbeitung ist:
+
+Tobias Mitter
+Priembergweg 64
+45257 Essen
+mitter.tobias@gmail.com
+
+## 3. Welche Daten wir erheben
+
+Wir erheben und verarbeiten folgende personenbezogene Daten:
+
+### 3.1 Bei der Registrierung
+Bei der Erstellung eines Benutzerkontos erheben wir:
+- **Name** (Vor- und Nachname)
+- **E-Mail-Adresse**
+- **Telefonnummer** (falls zutreffend)
+- **Passwort** (verschlüsselt gespeichert)
+
+### 3.2 Bei der Nutzung der App
+- Informationen über Ihre Nutzung der App-Funktionen
+- Zeitstempel von Aktivitäten
+
+## 4. Zweck und Rechtsgrundlage der Datenverarbeitung
+
+Wir verarbeiten Ihre personenbezogenen Daten zu folgenden Zwecken:
+
+### 4.1 Bereitstellung der App-Funktionen
+- **Zweck:** Erstellung und Verwaltung Ihres Benutzerkontos
+- **Rechtsgrundlage:** Vertragserfüllung (Art. 6 Abs. 1 lit. b DSGVO)
+
+### 4.2 Kommunikation
+- **Zweck:** Kontaktaufnahme für Support-Anfragen und wichtige Benachrichtigungen
+- **Rechtsgrundlage:** Vertragserfüllung (Art. 6 Abs. 1 lit. b DSGVO) bzw. berechtigtes Interesse (Art. 6 Abs. 1 lit. f DSGVO)
+
+### 4.3 Verbesserung unserer Dienste
+- **Zweck:** Analyse und Optimierung der App-Funktionalität
+- **Rechtsgrundlage:** Berechtigtes Interesse (Art. 6 Abs. 1 lit. f DSGVO)
+
+## 5. Datenweitergabe und Drittanbieter
+
+### 5.1 Cloud-Dienste
+Wir nutzen Cloud-Dienste zur Speicherung und Verarbeitung Ihrer Daten:
+
+- **Cloud-Anbieter:** Replit
+- **Standort der Server:** Europa
+- **Zweck:** Sichere Speicherung und Bereitstellung Ihrer Daten
+
+Diese Anbieter verarbeiten Daten in unserem Auftrag und sind vertraglich zur Einhaltung der DSGVO verpflichtet (Auftragsverarbeitungsvertrag gemäß Art. 28 DSGVO).
+
+### 5.2 Keine Weitergabe an Dritte
+Wir verkaufen Ihre Daten nicht an Dritte und geben sie nicht ohne Ihre ausdrückliche Einwilligung weiter, es sei denn:
+- Es besteht eine gesetzliche Verpflichtung
+- Es ist zur Durchsetzung unserer Rechte erforderlich
+- Es dient dem Schutz der Sicherheit oder Rechte anderer Nutzer
+
+## 6. Datensicherheit
+
+Wir setzen technische und organisatorische Sicherheitsmaßnahmen ein, um Ihre Daten gegen zufällige oder vorsätzliche Manipulation, Verlust, Zerstörung oder den Zugriff unberechtigter Personen zu schützen:
+
+- **Verschlüsselung:** Alle sensiblen Daten werden verschlüsselt übertragen (SSL/TLS) und gespeichert
+- **Passwort-Schutz:** Passwörter werden mit modernen Hash-Verfahren gespeichert
+- **Zugriffskontrolle:** Nur autorisierte Personen haben Zugriff auf personenbezogene Daten
+- **Regelmäßige Sicherheitsupdates** unserer Systeme
+
+## 7. Speicherdauer
+
+Wir speichern Ihre personenbezogenen Daten nur so lange, wie es für die jeweiligen Zwecke erforderlich ist:
+
+- **Kontodaten:** Solange Ihr Benutzerkonto aktiv ist
+- **Nach Kontolöschung:** Daten werden innerhalb von 30 Tagen vollständig gelöscht, sofern keine gesetzlichen Aufbewahrungspflichten bestehen
+
+## 8. Ihre Rechte
+
+Gemäß der DSGVO haben Sie folgende Rechte bezüglich Ihrer personenbezogenen Daten:
+
+### 8.1 Auskunftsrecht (Art. 15 DSGVO)
+Sie haben das Recht, Auskunft über die von uns verarbeiteten personenbezogenen Daten zu erhalten.
+
+### 8.2 Recht auf Berichtigung (Art. 16 DSGVO)
+Sie können die Berichtigung unrichtiger oder die Vervollständigung unvollständiger Daten verlangen.
+
+### 8.3 Recht auf Löschung (Art. 17 DSGVO)
+Sie können die Löschung Ihrer personenbezogenen Daten verlangen, sofern keine gesetzlichen Aufbewahrungspflichten entgegenstehen.
+
+### 8.4 Recht auf Einschränkung der Verarbeitung (Art. 18 DSGVO)
+Sie können unter bestimmten Voraussetzungen die Einschränkung der Verarbeitung Ihrer Daten verlangen.
+
+### 8.5 Recht auf Datenübertragbarkeit (Art. 20 DSGVO)
+Sie haben das Recht, Ihre Daten in einem strukturierten, gängigen und maschinenlesbaren Format zu erhalten.
+
+### 8.6 Widerspruchsrecht (Art. 21 DSGVO)
+Sie können der Verarbeitung Ihrer Daten aus Gründen, die sich aus Ihrer besonderen Situation ergeben, widersprechen.
+
+### 8.7 Recht auf Widerruf der Einwilligung (Art. 7 Abs. 3 DSGVO)
+Sofern die Verarbeitung auf Ihrer Einwilligung basiert, können Sie diese jederzeit widerrufen.
+
+**Kontakt zur Ausübung Ihrer Rechte:**  
+[Ihre E-Mail-Adresse]
+
+## 9. Kontolöschung
+
+Sie können Ihr Benutzerkonto jederzeit innerhalb der App löschen:
+1. Öffnen Sie die Einstellungen in der App
+2. Wählen Sie "Konto löschen"
+3. Bestätigen Sie die Löschung
+
+Alternativ können Sie uns per E-Mail an mitter.tobias@gmail.com kontaktieren.
+
+## 10. Minderjährige
+
+Unsere App richtet sich nicht an Personen unter 16 Jahren. Wir erheben nicht wissentlich personenbezogene Daten von Kindern unter 16 Jahren. Falls wir feststellen, dass wir versehentlich Daten von Minderjährigen erhoben haben, werden wir diese umgehend löschen.
+
+## 11. Internationale Datentransfers
+
+Sollten Daten in Länder außerhalb des Europäischen Wirtschaftsraums (EWR) übertragen werden, stellen wir sicher, dass ein angemessenes Datenschutzniveau gewährleistet ist durch:
+- EU-Standardvertragsklauseln
+- Angemessenheitsbeschlüsse der EU-Kommission
+- Andere gesetzlich anerkannte Garantien
+
+## 12. Beschwerderecht
+
+Sie haben das Recht, sich bei einer Datenschutz-Aufsichtsbehörde über die Verarbeitung Ihrer personenbezogenen Daten zu beschweren.
+
+**Zuständige Aufsichtsbehörde in Deutschland:**  
+Die Landesbeauftragte/der Landesbeauftragte für Datenschutz Ihres Bundeslandes oder der Bundesbeauftragte für den Datenschutz und die Informationsfreiheit.
+
+## 13. Änderungen dieser Datenschutzrichtlinie
+
+Wir behalten uns vor, diese Datenschutzrichtlinie zu aktualisieren, um Änderungen unserer Praktiken oder aus rechtlichen Gründen zu berücksichtigen. Die aktuelle Version ist stets in der App verfügbar. Bei wesentlichen Änderungen werden wir Sie per E-Mail oder durch eine Benachrichtigung in der App informieren.
+
+## 14. Kontakt
+
+Bei Fragen oder Anliegen zum Datenschutz können Sie uns kontaktieren:
+
+**E-Mail:** mitter.tobias@gmail.com
+**Adresse:** Priembergweg 64, 45257 Essen
+
+---
+
+**Letzte Aktualisierung:** 8. Februar 2026
