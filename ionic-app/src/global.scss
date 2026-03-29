@@ -1,0 +1,172 @@
+// Ionic Framework global styles
+// https://ionicframework.com/docs/layout/global-stylesheets
+
+@import '@ionic/angular/css/core.css';
+@import '@ionic/angular/css/normalize.css';
+@import '@ionic/angular/css/structure.css';
+@import '@ionic/angular/css/typography.css';
+@import '@ionic/angular/css/display.css';
+@import '@ionic/angular/css/padding.css';
+@import '@ionic/angular/css/float-elements.css';
+@import '@ionic/angular/css/text-alignment.css';
+@import '@ionic/angular/css/text-transformation.css';
+@import '@ionic/angular/css/flex-utils.css';
+
+/* ─── Global App Styles ─────────────────────────────────────────────── */
+
+* {
+  box-sizing: border-box;
+}
+
+// Ion-content: warm beige-to-white gradient background
+ion-content {
+  --background: linear-gradient(180deg, #d4e8dc 0%, #ede8e2 25%, #ede8e2 100%);
+}
+
+// Cards: rounded with subtle shadow
+ion-card {
+  border-radius: 16px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+  margin: 0;
+}
+
+ion-card-content {
+  padding: 14px 16px;
+}
+
+// Buttons: rounded pill shape
+ion-button {
+  --border-radius: 12px;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  height: 52px;
+  font-size: 16px;
+
+  &.btn-outline {
+    --border-radius: 12px;
+    --border-width: 1.5px;
+  }
+}
+
+// Toolbar: transparent with no border
+ion-toolbar {
+  --background: transparent;
+  --border-width: 0;
+  --padding-top: 8px;
+  --padding-bottom: 8px;
+}
+
+ion-header {
+  &::after {
+    display: none;
+  }
+}
+
+// Tab bar: white pill-shaped, floating look
+ion-tab-bar {
+  height: 64px;
+  padding-bottom: 4px;
+  border-top: 1px solid rgba(0, 0, 0, 0.08);
+}
+
+ion-tab-button {
+  --color: #6b6b6b;
+  --color-selected: #e2001a;
+  font-size: 11px;
+  font-weight: 500;
+}
+
+// Progress bar: rounded ends
+ion-progress-bar {
+  border-radius: 4px;
+  height: 6px;
+  --buffer-background: #e8e8e8;
+}
+
+// ─── Shared Component: Avatar Chip ──────────────────────────────────────
+.avatar-chip {
+  position: relative;
+  width: 40px;
+  height: 40px;
+  background: #ffffff;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 1px 6px rgba(0, 0, 0, 0.12);
+  cursor: pointer;
+
+  .avatar-initials {
+    font-size: 14px;
+    font-weight: 700;
+    color: #1a1a1a;
+    letter-spacing: 0.5px;
+  }
+
+  .notification-dot {
+    position: absolute;
+    top: 1px;
+    right: 1px;
+    width: 10px;
+    height: 10px;
+    background: #e2001a;
+    border-radius: 50%;
+    border: 2px solid #fff;
+  }
+}
+
+// ─── Shared Component: Stats/Action Button ──────────────────────────────
+.stats-pill-btn {
+  --border-radius: 10px;
+  --border-color: rgba(0, 0, 0, 0.14);
+  --color: #1a1a1a;
+  --background: rgba(255, 255, 255, 0.85);
+  font-weight: 600;
+  font-size: 14px;
+  height: 36px;
+}
+
+// ─── Shared Component: Section Header ───────────────────────────────────
+.section-header {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 20px 20px 8px;
+
+  h2 {
+    font-size: 20px;
+    font-weight: 700;
+    color: #1a1a1a;
+    margin: 0;
+  }
+
+  ion-icon {
+    color: #6b6b6b;
+    font-size: 18px;
+  }
+}
+
+// ─── Shared Component: Green "In Belieferung" Badge ─────────────────────
+.status-badge {
+  display: inline-block;
+  background: #d6f0d0;
+  color: #2d7a2d;
+  font-size: 13px;
+  font-weight: 600;
+  padding: 5px 12px;
+  border-radius: 20px;
+  margin-bottom: 12px;
+}
+
+// ─── Shared Component: Connected Badge ──────────────────────────────────
+.connected-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  background: #d6f0d0;
+  color: #2d7a2d;
+  font-size: 13px;
+  font-weight: 600;
+  padding: 4px 10px;
+  border-radius: 20px;
+}

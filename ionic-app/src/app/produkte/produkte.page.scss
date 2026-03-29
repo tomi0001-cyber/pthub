@@ -1,0 +1,84 @@
+.page-title {
+  font-size: 20px;
+  font-weight: 700;
+  color: #1a1a1a;
+}
+
+.page-content {
+  padding: 8px 20px 32px;
+}
+
+.page-subtitle {
+  font-size: 15px;
+  color: #6b6b6b;
+  line-height: 1.5;
+  margin: 0 0 24px;
+}
+
+// ── Product Grid ──────────────────────────────────────────────────────────
+.product-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.product-card {
+  margin: 0;
+
+  ion-card-content {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+}
+
+.product-icon-wrap {
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 4px;
+
+  ion-icon {
+    font-size: 24px;
+    color: #ffffff;
+  }
+
+  &.red {
+    background: #e2001a;
+  }
+
+  &.green {
+    background: #2d7a2d;
+  }
+
+  &.blue {
+    background: #1a6fa8;
+  }
+
+  &.purple {
+    background: #8b2fc9;
+  }
+}
+
+.product-name {
+  font-size: 17px;
+  font-weight: 700;
+  color: #1a1a1a;
+  margin: 0;
+}
+
+.product-desc {
+  font-size: 14px;
+  color: #6b6b6b;
+  margin: 0 0 8px;
+  line-height: 1.4;
+}
+
+.product-btn {
+  --border-radius: 10px;
+  --border-width: 1.5px;
+  font-weight: 600;
+}

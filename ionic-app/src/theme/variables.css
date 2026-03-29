@@ -1,0 +1,88 @@
+/* E.ON Energy Brand — Ionic CSS Variables */
+
+:root {
+  /* Primary: E.ON Red */
+  --ion-color-primary: #e2001a;
+  --ion-color-primary-rgb: 226, 0, 26;
+  --ion-color-primary-contrast: #ffffff;
+  --ion-color-primary-contrast-rgb: 255, 255, 255;
+  --ion-color-primary-shade: #c70017;
+  --ion-color-primary-tint: #e51a31;
+
+  /* Secondary: Warm Beige */
+  --ion-color-secondary: #ede8e2;
+  --ion-color-secondary-rgb: 237, 232, 226;
+  --ion-color-secondary-contrast: #1a1a1a;
+  --ion-color-secondary-contrast-rgb: 26, 26, 26;
+  --ion-color-secondary-shade: #d1ccc7;
+  --ion-color-secondary-tint: #efebe5;
+
+  /* Tertiary: Purple for gradient */
+  --ion-color-tertiary: #8b2fc9;
+  --ion-color-tertiary-rgb: 139, 47, 201;
+  --ion-color-tertiary-contrast: #ffffff;
+  --ion-color-tertiary-contrast-rgb: 255, 255, 255;
+  --ion-color-tertiary-shade: #7a29b1;
+  --ion-color-tertiary-tint: #9744ce;
+
+  /* Success: Green for badges */
+  --ion-color-success: #2d7a2d;
+  --ion-color-success-rgb: 45, 122, 45;
+  --ion-color-success-contrast: #ffffff;
+  --ion-color-success-contrast-rgb: 255, 255, 255;
+  --ion-color-success-shade: #276b27;
+  --ion-color-success-tint: #428742;
+
+  --ion-color-warning: #ffc409;
+  --ion-color-warning-rgb: 255, 196, 9;
+  --ion-color-warning-contrast: #000000;
+  --ion-color-warning-contrast-rgb: 0, 0, 0;
+  --ion-color-warning-shade: #e0ac08;
+  --ion-color-warning-tint: #ffca22;
+
+  --ion-color-danger: #e2001a;
+  --ion-color-danger-rgb: 226, 0, 26;
+  --ion-color-danger-contrast: #ffffff;
+  --ion-color-danger-contrast-rgb: 255, 255, 255;
+  --ion-color-danger-shade: #c70017;
+  --ion-color-danger-tint: #e51a31;
+
+  --ion-color-dark: #1a1a1a;
+  --ion-color-dark-rgb: 26, 26, 26;
+  --ion-color-dark-contrast: #ffffff;
+  --ion-color-dark-contrast-rgb: 255, 255, 255;
+  --ion-color-dark-shade: #171717;
+  --ion-color-dark-tint: #313131;
+
+  --ion-color-medium: #6b6b6b;
+  --ion-color-medium-rgb: 107, 107, 107;
+  --ion-color-medium-contrast: #ffffff;
+  --ion-color-medium-contrast-rgb: 255, 255, 255;
+  --ion-color-medium-shade: #5e5e5e;
+  --ion-color-medium-tint: #7a7a7a;
+
+  --ion-color-light: #f4f5f8;
+  --ion-color-light-rgb: 244, 245, 248;
+  --ion-color-light-contrast: #000000;
+  --ion-color-light-contrast-rgb: 0, 0, 0;
+  --ion-color-light-shade: #d7d8da;
+  --ion-color-light-tint: #f5f6f9;
+
+  /* App-level overrides */
+  --ion-background-color: #ede8e2;
+  --ion-background-color-rgb: 237, 232, 226;
+  --ion-text-color: #1a1a1a;
+  --ion-text-color-rgb: 26, 26, 26;
+  --ion-card-background: #ffffff;
+  --ion-font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', 'Roboto', sans-serif;
+
+  /* Tab bar */
+  --ion-tab-bar-background: #ffffff;
+  --ion-tab-bar-border-color: rgba(0, 0, 0, 0.08);
+  --ion-tab-bar-color: #6b6b6b;
+  --ion-tab-bar-color-selected: #e2001a;
+
+  /* Toolbar */
+  --ion-toolbar-background: transparent;
+  --ion-toolbar-border-color: transparent;
+}

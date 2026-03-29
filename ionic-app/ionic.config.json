@@ -1,0 +1,7 @@
+{
+  "name": "Energie App",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}

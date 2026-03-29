@@ -1,0 +1,368 @@
+ion-content {
+  --background: #f5f0ea;
+}
+
+// ── Hero Car Section ──────────────────────────────────────────────────────
+.hero-car-section {
+  background: linear-gradient(180deg, #d4e8dc 0%, #e8e4dc 100%);
+  padding: 16px 20px 0;
+  text-align: center;
+}
+
+.hero-status {
+  font-size: 15px;
+  color: #4a4a4a;
+  margin: 0 0 8px;
+  font-weight: 400;
+}
+
+.hero-car {
+  .car-svg {
+    width: 100%;
+    max-width: 320px;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+  }
+}
+
+// ── Section Padding ───────────────────────────────────────────────────────
+.section-padding {
+  padding: 0 16px;
+  margin-top: 12px;
+}
+
+// ── Ladezustand Card ──────────────────────────────────────────────────────
+.ladezustand-card {
+  margin: 0;
+}
+
+.lz-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 8px;
+}
+
+.lz-label {
+  font-size: 14px;
+  color: #6b6b6b;
+  font-weight: 500;
+}
+
+.lz-value {
+  display: flex;
+  align-items: baseline;
+  gap: 3px;
+  flex-wrap: nowrap;
+}
+
+.big-num {
+  font-size: 28px;
+  font-weight: 700;
+  color: #1a1a1a;
+}
+
+.lz-unit {
+  font-size: 15px;
+  font-weight: 500;
+  color: #6b6b6b;
+}
+
+.lz-approx {
+  font-size: 16px;
+  color: #6b6b6b;
+  margin: 0 4px;
+}
+
+// ── Lademodus Card ────────────────────────────────────────────────────────
+.lademodus-card {
+  margin: 0;
+  --background: #f0ece6;
+}
+
+.lademodus-segment {
+  --background: rgba(0, 0, 0, 0.08);
+  --border-radius: 10px;
+  margin-bottom: 16px;
+
+  ion-segment-button {
+    --color: #6b6b6b;
+    --color-checked: #1a1a1a;
+    --background-checked: #1a1a1a;
+    --indicator-color: #1a1a1a;
+    --border-radius: 8px;
+    min-height: 36px;
+    font-size: 13px;
+    font-weight: 600;
+
+    ion-label {
+      font-size: 13px;
+    }
+
+    &.segment-button-checked {
+      ion-label,
+      ion-icon {
+        color: #ffffff;
+      }
+    }
+  }
+}
+
+// ── Mode Details ──────────────────────────────────────────────────────────
+.mode-details {
+  margin-top: 4px;
+}
+
+.forecast-row {
+  display: flex;
+  align-items: center;
+  padding: 10px 0;
+
+  &.top-border {
+    border-top: 1px solid rgba(0, 0, 0, 0.07);
+  }
+}
+
+.forecast-label {
+  flex: 1;
+  font-size: 14px;
+  color: #4a4a4a;
+}
+
+.forecast-amount {
+  font-size: 15px;
+  font-weight: 700;
+  color: #1a1a1a;
+  margin-right: 6px;
+}
+
+ion-icon.row-info {
+  font-size: 16px;
+  color: #b0b0b0;
+  flex-shrink: 0;
+}
+
+// ── Energy Bar ────────────────────────────────────────────────────────────
+.energy-bar-wrapper {
+  margin: 8px 0;
+}
+
+.energy-bar {
+  height: 8px;
+  border-radius: 4px;
+  overflow: hidden;
+  display: flex;
+
+  .energy-solar {
+    background: #c8302a;
+    height: 100%;
+  }
+
+  .energy-battery {
+    background: #4488cc;
+    height: 100%;
+  }
+
+  .energy-grid {
+    background: #8b2fc9;
+    height: 100%;
+  }
+}
+
+.energy-legend {
+  display: flex;
+  gap: 16px;
+  margin-top: 8px;
+
+  .legend-item {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 12px;
+    color: #4a4a4a;
+    font-weight: 500;
+  }
+
+  .legend-dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    flex-shrink: 0;
+
+    &.solar {
+      background: #c8302a;
+    }
+
+    &.battery {
+      background: #4488cc;
+    }
+
+    &.grid {
+      background: #8b2fc9;
+    }
+  }
+}
+
+.mode-info-text {
+  font-size: 14px;
+  color: #6b6b6b;
+  padding: 8px 0 4px;
+  margin: 0;
+}
+
+// ── CTA Button ────────────────────────────────────────────────────────────
+.cta-btn {
+  --border-radius: 12px;
+  height: 52px;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+// ── Settings List ─────────────────────────────────────────────────────────
+.settings-section {
+  margin-top: 8px;
+}
+
+.settings-list {
+  background: transparent;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.setting-item {
+  --background: #ffffff;
+  --border-radius: 12px;
+  --padding-start: 16px;
+  --padding-end: 16px;
+  --inner-padding-end: 0;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+
+  ion-label {
+    font-size: 15px;
+    color: #4a4a4a;
+  }
+}
+
+.setting-icon {
+  font-size: 20px;
+  color: #6b6b6b;
+  margin-right: 12px;
+}
+
+.setting-end {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.setting-value {
+  font-size: 17px;
+  font-weight: 700;
+  color: #1a1a1a;
+}
+
+.edit-icon {
+  font-size: 18px;
+  color: #b0b0b0;
+}
+
+// ── Smart Bonus Card ──────────────────────────────────────────────────────
+.smart-bonus-card {
+  margin: 0;
+}
+
+.bonus-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.bonus-title {
+  font-size: 18px;
+  font-weight: 700;
+  color: #1a1a1a;
+  margin: 0;
+}
+
+.days-badge {
+  background: #ede8d0;
+  color: #7a6a20;
+  font-size: 12px;
+  font-weight: 600;
+  padding: 3px 10px;
+  border-radius: 20px;
+}
+
+.bonus-clocks {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 12px;
+
+  .clock-icon {
+    width: 36px;
+    height: 36px;
+    flex-shrink: 0;
+
+    svg {
+      width: 100%;
+      height: 100%;
+    }
+
+    &.inactive {
+      opacity: 0.4;
+    }
+  }
+}
+
+.bonus-text {
+  font-size: 13px;
+  color: #6b6b6b;
+  margin: 0 0 16px;
+}
+
+.bonus-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 16px;
+  padding-top: 12px;
+  border-top: 1px solid rgba(0, 0, 0, 0.07);
+}
+
+.bonus-earned {
+  display: flex;
+  align-items: baseline;
+  gap: 2px;
+
+  .bonus-earned-value {
+    font-size: 18px;
+    font-weight: 700;
+    color: #1a1a1a;
+  }
+
+  .bonus-earned-max {
+    font-size: 13px;
+    color: #6b6b6b;
+  }
+}
+
+.bonus-total {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+
+  .bonus-total-value {
+    font-size: 18px;
+    font-weight: 700;
+    color: #1a1a1a;
+  }
+
+  .bonus-coin {
+    font-size: 20px;
+  }
+}

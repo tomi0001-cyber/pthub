@@ -1,0 +1,300 @@
+<ion-header>
+  <ion-toolbar>
+    <ion-buttons slot="start">
+      <ion-back-button defaultHref="/tabs/manager" text="Auto"></ion-back-button>
+    </ion-buttons>
+    <ion-buttons slot="end">
+      <ion-button fill="outline" size="small" class="stats-pill-btn">
+        <ion-icon slot="start" name="bar-chart-outline"></ion-icon>
+        Statistiken
+      </ion-button>
+    </ion-buttons>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content>
+
+  <!-- Hero: EV Car Illustration -->
+  <div class="hero-car-section">
+    <p class="hero-status">Ihr Auto ist bereit zum Laden.</p>
+    <div class="hero-car">
+      <svg viewBox="0 0 300 180" xmlns="http://www.w3.org/2000/svg" class="car-svg" aria-label="Elektroauto">
+        <defs>
+          <linearGradient id="carGrad" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#e8e8ec"/>
+            <stop offset="100%" stop-color="#c8c8d0"/>
+          </linearGradient>
+          <linearGradient id="groundGrad" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#ede8e2"/>
+            <stop offset="100%" stop-color="#f5f0ea"/>
+          </linearGradient>
+        </defs>
+
+        <!-- Ground -->
+        <ellipse cx="150" cy="158" rx="120" ry="14" fill="rgba(0,0,0,0.07)"/>
+        <rect x="0" y="155" width="300" height="25" fill="url(#groundGrad)"/>
+
+        <!-- Car body (silver/grey, modern sedan style) -->
+        <rect x="35" y="90" width="230" height="65" fill="url(#carGrad)" rx="10"/>
+
+        <!-- Car roof -->
+        <path d="M 75 90 Q 80 52 110 48 L 200 48 Q 228 50 235 90 Z" fill="#d8d8e0"/>
+
+        <!-- Windshield -->
+        <path d="M 90 88 Q 93 58 115 54 L 185 54 Q 204 58 208 88 Z" fill="#b8d4e8" opacity="0.85"/>
+
+        <!-- Side window -->
+        <rect x="85" y="60" width="50" height="28" fill="#b8d4e8" rx="3" opacity="0.8"/>
+        <rect x="145" y="60" width="45" height="28" fill="#b8d4e8" rx="3" opacity="0.8"/>
+
+        <!-- Door lines -->
+        <line x1="140" y1="90" x2="140" y2="155" stroke="#b8b8c0" stroke-width="1.5"/>
+        <line x1="190" y1="90" x2="190" y2="155" stroke="#b8b8c0" stroke-width="1.5"/>
+
+        <!-- Door handles -->
+        <rect x="155" y="118" width="18" height="5" fill="#b0b0b8" rx="2.5"/>
+        <rect x="200" y="118" width="18" height="5" fill="#b0b0b8" rx="2.5"/>
+
+        <!-- Headlights -->
+        <rect x="35" y="108" width="20" height="12" fill="#f0e8b0" rx="3" opacity="0.9"/>
+        <rect x="245" y="108" width="20" height="12" fill="#f0d090" rx="3" opacity="0.7"/>
+
+        <!-- Wheels -->
+        <circle cx="88" cy="152" r="22" fill="#2a2a2a"/>
+        <circle cx="88" cy="152" r="14" fill="#444"/>
+        <circle cx="88" cy="152" r="7" fill="#888"/>
+        <circle cx="88" cy="152" r="3" fill="#aaa"/>
+
+        <circle cx="212" cy="152" r="22" fill="#2a2a2a"/>
+        <circle cx="212" cy="152" r="14" fill="#444"/>
+        <circle cx="212" cy="152" r="7" fill="#888"/>
+        <circle cx="212" cy="152" r="3" fill="#aaa"/>
+
+        <!-- Charging cable (right side) -->
+        <circle cx="258" cy="118" r="5" fill="#8b8b8b"/>
+        <path d="M 263 118 Q 280 120 285 130 Q 288 138 285 148 Q 280 158 270 158" stroke="#888" stroke-width="3" fill="none" stroke-linecap="round"/>
+        <!-- Charge port glow -->
+        <circle cx="258" cy="118" r="3" fill="#4fc3f7" opacity="0.8"/>
+      </svg>
+    </div>
+  </div>
+
+  <!-- Ladezustand Card -->
+  <div class="section-padding">
+    <ion-card class="ladezustand-card">
+      <ion-card-content>
+        <div class="lz-header">
+          <span class="lz-label">Ladezustand</span>
+          <span class="connected-badge">
+            <svg width="12" height="12" viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M5 1L3 6H6L4.5 11L9 5H6L8 1H5Z" fill="#2d7a2d" stroke="#2d7a2d" stroke-width="0.5"/>
+            </svg>
+            Angeschlossen
+          </span>
+        </div>
+        <div class="lz-value">
+          <span class="big-num">65</span><span class="lz-unit">%</span>
+          <span class="lz-approx">≈</span>
+          <span class="big-num">336</span><span class="lz-unit">km</span>
+        </div>
+      </ion-card-content>
+    </ion-card>
+  </div>
+
+  <!-- Lademodus Section -->
+  <div class="section-header">
+    <h2>Lademodus</h2>
+    <ion-icon name="information-circle-outline"></ion-icon>
+  </div>
+
+  <div class="section-padding">
+    <ion-card class="lademodus-card">
+      <ion-card-content>
+        <!-- Segment Control -->
+        <ion-segment [(ngModel)]="selectedMode" class="lademodus-segment">
+          <ion-segment-button value="smart">
+            <ion-icon name="time-outline"></ion-icon>
+            <ion-label>Smart</ion-label>
+          </ion-segment-button>
+          <ion-segment-button value="solar">
+            <ion-icon name="sunny-outline"></ion-icon>
+            <ion-label>Solar</ion-label>
+          </ion-segment-button>
+          <ion-segment-button value="schnell">
+            <ion-icon name="flash-outline"></ion-icon>
+            <ion-label>Schnell</ion-label>
+          </ion-segment-button>
+        </ion-segment>
+
+        <!-- Smart Mode Details -->
+        @if (selectedMode === 'smart') {
+          <div class="mode-details">
+            <div class="forecast-row">
+              <span class="forecast-label">Voraussichtliche Kosten</span>
+              <span class="forecast-amount">1,70 €</span>
+              <ion-icon name="information-circle-outline" class="row-info"></ion-icon>
+            </div>
+            <div class="forecast-row top-border">
+              <span class="forecast-label">Prognostizierte Energienutzung</span>
+              <ion-icon name="information-circle-outline" class="row-info"></ion-icon>
+            </div>
+            <!-- Energy bar: Solar | Battery | Grid -->
+            <div class="energy-bar-wrapper">
+              <div class="energy-bar">
+                <div class="energy-solar" style="width: 50%"></div>
+                <div class="energy-battery" style="width: 25%"></div>
+                <div class="energy-grid" style="width: 25%"></div>
+              </div>
+            </div>
+            <div class="energy-legend">
+              <span class="legend-item">
+                <span class="legend-dot solar"></span>Solar
+              </span>
+              <span class="legend-item">
+                <span class="legend-dot battery"></span>Battery
+              </span>
+              <span class="legend-item">
+                <span class="legend-dot grid"></span>Grid
+              </span>
+            </div>
+          </div>
+        }
+
+        @if (selectedMode === 'solar') {
+          <div class="mode-details">
+            <p class="mode-info-text">Laden ausschließlich mit Solarstrom vom eigenen Dach.</p>
+          </div>
+        }
+
+        @if (selectedMode === 'schnell') {
+          <div class="mode-details">
+            <p class="mode-info-text">Schnellstmöglich laden mit maximaler Ladeleistung.</p>
+          </div>
+        }
+      </ion-card-content>
+    </ion-card>
+  </div>
+
+  <!-- CTA: Smartes Laden starten -->
+  <div class="section-padding">
+    <ion-button
+      expand="block"
+      color="primary"
+      class="cta-btn"
+      (click)="startSmartCharging()"
+    >
+      <ion-icon slot="start" name="play-outline"></ion-icon>
+      Smartes Laden starten
+    </ion-button>
+  </div>
+
+  <!-- Settings: Abfahrt & Ladeziel -->
+  <div class="section-padding settings-section">
+    <ion-list class="settings-list" lines="none">
+      <ion-item class="setting-item">
+        <ion-icon slot="start" name="time-outline" class="setting-icon"></ion-icon>
+        <ion-label>Abfahrt</ion-label>
+        <div slot="end" class="setting-end">
+          <span class="setting-value">07:15</span>
+          <ion-icon name="create-outline" class="edit-icon"></ion-icon>
+        </div>
+      </ion-item>
+
+      <ion-item class="setting-item">
+        <ion-icon slot="start" name="flag-outline" class="setting-icon"></ion-icon>
+        <ion-label>Ladeziel</ion-label>
+        <div slot="end" class="setting-end">
+          <span class="setting-value">80 %</span>
+          <ion-icon name="create-outline" class="edit-icon"></ion-icon>
+        </div>
+      </ion-item>
+    </ion-list>
+  </div>
+
+  <!-- Smart Bonus Card -->
+  <div class="section-padding">
+    <ion-card class="smart-bonus-card">
+      <ion-card-content>
+        <div class="bonus-header">
+          <h3 class="bonus-title">Smart Bonus</h3>
+          <span class="days-badge">Noch 6 Tage</span>
+          <ion-icon name="information-circle-outline" class="row-info"></ion-icon>
+        </div>
+
+        <!-- 6 clock icons: 3 completed (red), 3 pending (gray) -->
+        <div class="bonus-clocks">
+          <div class="clock-icon active">
+            <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="16" cy="16" r="14" stroke="#e2001a" stroke-width="2.5" fill="none"/>
+              <line x1="16" y1="8" x2="16" y2="16" stroke="#e2001a" stroke-width="2.5" stroke-linecap="round"/>
+              <line x1="16" y1="16" x2="22" y2="20" stroke="#e2001a" stroke-width="2.5" stroke-linecap="round"/>
+              <path d="M 24 10 L 28 8 L 26 12" fill="#e2001a"/>
+            </svg>
+          </div>
+          <div class="clock-icon active">
+            <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="16" cy="16" r="14" stroke="#e2001a" stroke-width="2.5" fill="none"/>
+              <line x1="16" y1="8" x2="16" y2="16" stroke="#e2001a" stroke-width="2.5" stroke-linecap="round"/>
+              <line x1="16" y1="16" x2="22" y2="20" stroke="#e2001a" stroke-width="2.5" stroke-linecap="round"/>
+              <path d="M 24 10 L 28 8 L 26 12" fill="#e2001a"/>
+            </svg>
+          </div>
+          <div class="clock-icon active">
+            <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="16" cy="16" r="14" stroke="#e2001a" stroke-width="2.5" fill="none"/>
+              <line x1="16" y1="8" x2="16" y2="16" stroke="#e2001a" stroke-width="2.5" stroke-linecap="round"/>
+              <line x1="16" y1="16" x2="22" y2="20" stroke="#e2001a" stroke-width="2.5" stroke-linecap="round"/>
+              <path d="M 24 10 L 28 8 L 26 12" fill="#e2001a"/>
+            </svg>
+          </div>
+          <div class="clock-icon inactive">
+            <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="16" cy="16" r="14" stroke="#c8c8c8" stroke-width="2.5" fill="none"/>
+              <line x1="16" y1="8" x2="16" y2="16" stroke="#c8c8c8" stroke-width="2.5" stroke-linecap="round"/>
+              <line x1="16" y1="16" x2="22" y2="20" stroke="#c8c8c8" stroke-width="2.5" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <div class="clock-icon inactive">
+            <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="16" cy="16" r="14" stroke="#c8c8c8" stroke-width="2.5" fill="none"/>
+              <line x1="16" y1="8" x2="16" y2="16" stroke="#c8c8c8" stroke-width="2.5" stroke-linecap="round"/>
+              <line x1="16" y1="16" x2="22" y2="20" stroke="#c8c8c8" stroke-width="2.5" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <div class="clock-icon inactive">
+            <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="16" cy="16" r="14" stroke="#c8c8c8" stroke-width="2.5" fill="none"/>
+              <line x1="16" y1="8" x2="16" y2="16" stroke="#c8c8c8" stroke-width="2.5" stroke-linecap="round"/>
+              <line x1="16" y1="16" x2="22" y2="20" stroke="#c8c8c8" stroke-width="2.5" stroke-linecap="round"/>
+            </svg>
+          </div>
+        </div>
+
+        <p class="bonus-text">3 von 6 intelligente Ladevorgänge in der Nacht</p>
+
+        <ion-button
+          expand="block"
+          color="primary"
+          class="cta-btn"
+          (click)="startSmartCharging()"
+        >
+          <ion-icon slot="start" name="play-outline"></ion-icon>
+          Smartes Laden starten
+        </ion-button>
+
+        <!-- Bonus Progress Footer -->
+        <div class="bonus-footer">
+          <div class="bonus-earned">
+            <span class="bonus-earned-value">0 €</span>
+            <span class="bonus-earned-max">/ 20 €</span>
+          </div>
+          <div class="bonus-total">
+            <span class="bonus-total-value">140 €</span>
+            <span class="bonus-coin">💰</span>
+          </div>
+        </div>
+      </ion-card-content>
+    </ion-card>
+  </div>
+
+</ion-content>

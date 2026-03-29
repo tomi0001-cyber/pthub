@@ -1,0 +1,135 @@
+.page-content {
+  padding: 0 0 32px;
+}
+
+// ── Stats Button Row ──────────────────────────────────────────────────────
+.stats-button-row {
+  display: flex;
+  justify-content: center;
+  padding: 4px 20px 0;
+}
+
+// ── Hero House ────────────────────────────────────────────────────────────
+.hero-house {
+  width: 100%;
+  padding: 0;
+  overflow: hidden;
+
+  .house-svg {
+    width: 100%;
+    height: auto;
+    display: block;
+  }
+}
+
+// ── Device Cards ──────────────────────────────────────────────────────────
+.devices-grid {
+  padding: 8px 20px 0;
+
+  ion-row {
+    margin-bottom: 12px;
+  }
+
+  ion-col {
+    padding: 0 6px;
+
+    &:first-child {
+      padding-left: 0;
+    }
+
+    &:last-child {
+      padding-right: 0;
+    }
+  }
+}
+
+.device-card {
+  cursor: pointer;
+  transition: transform 0.1s ease;
+
+  &:active {
+    transform: scale(0.97);
+  }
+}
+
+.device-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 6px;
+}
+
+.device-label {
+  font-size: 14px;
+  color: #6b6b6b;
+  font-weight: 500;
+}
+
+.chevron {
+  font-size: 14px;
+  color: #c0c0c0;
+}
+
+.device-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+.device-value {
+  font-size: 24px;
+  font-weight: 700;
+  color: #1a1a1a;
+  display: flex;
+  align-items: baseline;
+  gap: 2px;
+}
+
+.device-unit {
+  font-size: 13px;
+  font-weight: 500;
+  color: #6b6b6b;
+}
+
+// ── Device Icons ──────────────────────────────────────────────────────────
+.device-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.car-icon svg {
+  width: 52px;
+  height: auto;
+}
+
+.battery-icon svg {
+  width: 28px;
+  height: auto;
+}
+
+.solar-icon svg {
+  width: 48px;
+  height: auto;
+}
+
+.heatpump-icon svg {
+  width: 36px;
+  height: auto;
+}
+
+// ── Custom Gradient Progress Bar (Stromspeicher) ──────────────────────────
+.progress-gradient {
+  height: 6px;
+  background: #e8e8e8;
+  border-radius: 4px;
+  overflow: hidden;
+
+  .progress-fill {
+    height: 100%;
+    background: linear-gradient(90deg, #e2001a 0%, #8b2fc9 100%);
+    border-radius: 4px;
+    transition: width 0.3s ease;
+  }
+}
